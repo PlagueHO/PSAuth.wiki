@@ -1,4 +1,3 @@
 # PSAuth Cmdlets
-- [Get-PSAuthorizationString](Get-PSAuthorizationString.md)
-- [Invoke-PSAuthRestMethod](Invoke-PSAuthRestMethod.md)
-
+- [Get-PSAuthorizationString](Get-PSAuthorizationString)
+- [Invoke-PSAuthRestMethod](Invoke-PSAuthRestMethod)
